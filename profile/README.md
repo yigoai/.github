@@ -1,10 +1,38 @@
-# 乙构智能
+<p align="left">
+  <a href="https://yigoai.top/">
+    <img src="../assets/yigoai-logo.svg" width="220" alt="乙构智能 YIGO AI">
+  </a>
+</p>
 
-### YIGO AI
+# 乙构智能 · YIGO AI
 
 **让企业更智能，让个人更高效。** · **少做重复，多做创造。**
 
 乙构智能聚焦 AI Agent、自动化、企业智能化与系统集成，让 AI 能力接入 ERP、协同平台、数据和真实业务流程，帮助企业重构工作流与人机协作方式。
+
+[官方网站](https://yigoai.top/) · [开源仓库](https://github.com/orgs/yigoai/repositories)
+
+---
+
+## 开源项目 · Open Source
+
+本页仅展示正式开源及获授权公开的项目与工具；客户定制交付与内部工程仓库不在此公开。
+
+| 开源项目 | 类型 | 定位 | 许可 |
+| --- | --- | --- | --- |
+| [**yigoai-factory-3d-dashboard**](https://github.com/yigoai/yigoai-factory-3d-dashboard) | Agent Skill + 3D 模板 | 工厂三维看板业务访谈、方案梳理与 Vite + Three.js 看板原型 | MIT |
+
+### [yigoai-factory-3d-dashboard](https://github.com/yigoai/yigoai-factory-3d-dashboard)
+
+面向工厂老板、仓库/车间主管与 AI 实施团队的开源 Agent Skill：既可由实施方拿来访谈工厂，也可直接交给客户自己与 AI 问答并导出《需求访谈回传单》；同时内置一套 **Vite + Three.js** 三维工厂看板模板，支持由 AI Agent 自动安装并搭建本地可交互 Demo。
+
+<p>
+  <a href="https://github.com/yigoai/yigoai-factory-3d-dashboard">
+    <img src="https://raw.githubusercontent.com/yigoai/yigoai-factory-3d-dashboard/main/assets/demo-preview.png" width="760" alt="乙构智能工厂三维看板示例">
+  </a>
+</p>
+
+---
 
 ## 我们做什么 · What We Do
 
@@ -24,11 +52,3 @@
 > 程序负责确定性数据流，AI 处理非确定性判断，关键风险由人确认。
 
 我们重视真实场景、清晰边界、可维护实现和持续迭代。
-
-## 项目与实践 · Projects & Practice
-
-本页只展示获得授权公开的项目与实践。客户交付、私有仓库和未公开的内部实验不在此列为开源项目。
-
-## 官方入口
-
-[官方网站](https://yigoai.top/) · [GitHub Organization](https://github.com/yigoai)
